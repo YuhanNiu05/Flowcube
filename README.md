@@ -1,3 +1,5 @@
+**简体中文** | [English](./README_EN.md)
+
 # FlowCube 🌍✨
 
 **心流魔方 · 专注成就星球**
