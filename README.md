@@ -6,6 +6,10 @@
 
 一个赛博朋克风格的专注计时应用，通过专注时间培养你的星球生态系统。
 
+<p align="center">
+  <img src="./assets/flowcube-product.png" alt="FlowCube 产品图" width="520" />
+</p>
+
 ## 🎬 演示视频
 
 https://github.com/user-attachments/assets/8d239d47-3981-4735-8a8b-894c2c9944af

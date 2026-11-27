@@ -6,6 +6,10 @@
 
 A cyberpunk-style focus timer that lets you cultivate a planetary ecosystem through focused time.
 
+<p align="center">
+  <img src="./assets/flowcube-product.png" alt="FlowCube product" width="520" />
+</p>
+
 ## 🎬 Demo Video
 
 https://github.com/user-attachments/assets/8d239d47-3981-4735-8a8b-894c2c9944af
