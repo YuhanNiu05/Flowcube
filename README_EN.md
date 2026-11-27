@@ -6,6 +6,10 @@
 
 A cyberpunk-style focus timer that lets you cultivate a planetary ecosystem through focused time.
 
+## 🎬 Demo Video
+
+https://github.com/user-attachments/assets/8d239d47-3981-4735-8a8b-894c2c9944af
+
 ## 🎉 Ready Out of the Box
 
 **No configuration required. Start using it right away!**
